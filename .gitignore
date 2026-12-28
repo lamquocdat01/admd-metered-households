@@ -1,0 +1,9 @@
+__pycache__/
+*.npz
+*.npy
+*.pickle
+*.zip
+*.7z
+*.tzst
+data/
+.env

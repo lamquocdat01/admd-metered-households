@@ -1,0 +1,12 @@
+item,value,out_of
+control passed,8,8
+D1 settings,16,16
+D2 settings,12,16
+both settings,12,16
+threshold,13,16
+D1 fails Alibaba n=N,0,4
+D2 fails IBM,3,8
+over sources > 99 %,0,16
+jackknife and bootstrap differ > 5 points,0,8
+redrawn > 20 %,0,16
+M=50 both,3,16

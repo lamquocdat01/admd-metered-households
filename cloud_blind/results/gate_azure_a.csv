@@ -1,0 +1,3 @@
+trace,metric,k,ij_first,ij_new,diff_ij,draw_first,draw_new,diff_draw,passed
+azure,a,8,0.922,0.922,0.0,0.349,0.349,0.0,True
+azure,a,32,0.931,0.931,0.0,0.15,0.15,0.0,True
